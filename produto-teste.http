@@ -1,0 +1,34 @@
+### Listar todos os livros
+GET http://localhost:3000/livros
+Accept: application/json
+
+### Buscar livro por ID
+GET http://localhost:3000/livros/2
+Accept: application/json
+
+
+### Criar um livros
+POST http://localhost:3000/livros
+Content-Type: application/json
+
+{
+    "titulo":"d",
+    "autor":"d" ,
+    "anoPublicacao": "7",
+    "disponivel": true
+}
+### Atualizar livros
+PUT http://localhost:3000/livros/3
+Content-Type: application/json
+
+{
+    "titulo":"d",
+    "autor":"d" ,
+    "anoPublicacao": "7",
+    "disponivel": false
+}
+
+###
+
+### Deletar livro
+DELETE http://localhost:3000/livros/2
